@@ -1,0 +1,27 @@
+{
+  "name": "bstack",
+  "displayName": "bstack",
+  "version": "0.1.0",
+  "description": "Engineer the stack, then use it, then spend fewer tokens. A personal agent stack with a thin proof loop.",
+  "author": {
+    "name": "Praveen Bandi"
+  },
+  "homepage": "https://github.com/bubblycoded/bstack",
+  "repository": "https://github.com/bubblycoded/bstack",
+  "license": "MIT",
+  "keywords": [
+    "bstack",
+    "bstack-mode",
+    "workflow",
+    "proof",
+    "review"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "workflow",
+    "proof",
+    "review",
+    "planning"
+  ],
+  "skills": "./skills/"
+}

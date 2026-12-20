@@ -1,0 +1,14 @@
+# Local secrets and machine config.
+.env
+.env.*
+
+# Working state. Keep notes, task runs, and caches off the public tree.
+/notes/
+/tasks/
+/cache/
+capability-cache.md
+
+# OS junk.
+.DS_Store
+Thumbs.db
+desktop.ini

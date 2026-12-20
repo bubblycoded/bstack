@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bstack",
+  "version": "0.1.0",
+  "description": "Engineer the stack, then use it, then spend fewer tokens. A personal agent stack with a thin proof loop.",
+  "author": {
+    "name": "Praveen Bandi"
+  },
+  "homepage": "https://github.com/bubblycoded/bstack",
+  "repository": "https://github.com/bubblycoded/bstack",
+  "license": "MIT",
+  "keywords": [
+    "bstack",
+    "bstack-mode",
+    "workflow",
+    "proof",
+    "agent-style"
+  ]
+}
